@@ -66,6 +66,6 @@ div {
     border-radius: 8px;
     box-shadow: 0 0 10px rgba(136, 204, 185, 0.5);
     padding: 20px 30px;
-    max-width: fit-content;
+    width: 80%;
     margin: 10px auto 0;
 }
