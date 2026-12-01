@@ -2,11 +2,11 @@
 
 ## 1. Planning & Requirements
 - [x] Define target user (e.g., individual budgeters, young investors, FIRE-minded users)
-- [ ] Decide monetization model (free, freemium, subscription) — affects feature gating
-- [ ] List supported account types: checking/savings, credit cards, brokerage, crypto, loans
-- [ ] Choose data source strategy: manual entry vs. bank-linking aggregator (Plaid, MX, Finicity, etc.)
-- [ ] Define core currencies/locales to support (single currency MVP vs. multi-currency)
-- [ ] Decide platform order: web first, mobile first, or parallel builds
+- [x] Decide monetization model (free, freemium, subscription) — Freemium and subscription for full freatures
+- [x] List supported account types: checking/savings, brokerage, crypto, Stocks
+- [x] Choose data source strategy: manual entry with bank-linking aggregator (Plaid) option
+- [x] Define core currencies/locales to support: US for now with future multi later
+- [x] Decide platform order: web first then parallel builds
 
 ## 2. Core Feature: Budgeting
 - [ ] Income tracking (recurring + one-off)
